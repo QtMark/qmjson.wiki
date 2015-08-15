@@ -1,4 +1,4 @@
-## Astyle Configuration
+## Astyle 2.05.1 Configuration
 
 `
 -A1 -p -U -y -k3 -W3 -n -z2 -Y -w -S -o -O --convert-tabs --min-conditional-indent=0 --indent=spaces=4
