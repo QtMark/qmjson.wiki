@@ -41,7 +41,7 @@ Whether a pull request is for a new feature, or a bug, the following will be req
 
 To format the code using astyle, use the following:
 
-`
+```
 ./tools/astyle/linux/run.sh
 ./tools/astyle/linux/run.sh clean
-`
+```
