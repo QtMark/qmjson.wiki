@@ -24,10 +24,24 @@ Once the RFC is approved, and the new feature is implemented, make sure that a l
 
 ### Bug Fixes 
 
-When a bug is discovered, a ticket must be opened. 
+When a bug is discovered, a ticket must be opened for the bug, even if a solution to the issue is already implemented. 
+
+https://github.com/QtMark/qmjson/issues
+
+Once an issue is created, please place a link to the issue in the pull request's commit message
 
 ### Common Requirements
 
-Unit Tests
-Documentation
+Whether a pull request is for a new feature, or a bug, the following will be required before a pull request is merged:
 
+* A unit test must exist that exercises the new feature, or bug that is being addressed in the pull request. If a unit test does not already exist, one must be created. 
+* Any changes to the API must also provide an update to the documentation for the modified APIs. 
+* All code must be formatted using the provided astyle scripts. 
+* Travis CI must report success on all test cases prior to approval
+
+To format the code using astyle, use the following:
+
+`
+./tools/astyle/linux/run.sh
+./tools/astyle/linux/run.sh clean
+`
