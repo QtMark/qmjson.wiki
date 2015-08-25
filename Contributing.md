@@ -18,20 +18,6 @@ New features are always welcome. Prior to submitting a pull request, you must pr
 
 https://groups.google.com/forum/#!forum/qtmark
 
-<iframe id="forum_embed"
-  src="javascript:void(0)"
-  scrolling="no"
-  frameborder="0"
-  width="900"
-  height="700">
-</iframe>
-<script type="text/javascript">
-  document.getElementById('forum_embed').src =
-     'https://groups.google.com/forum/embed/?place=forum/qtmark'
-     + '&showsearch=true&showpopout=true&showtabs=false'
-     + '&parenturl=' + encodeURIComponent(window.location.href);
-</script>
-
 The RFC will provide the owners with an opportunity to comment on your planned changes prior to it's development to help reduce the number of modifications that will need to be made to accept the pull request. It is perfectly fine develop the modifications to this library prior to getting an RFC approved, but be forewarned that changes might be required. 
 
 Once the RFC is approved, and the new feature is implemented, make sure that a link to the RFC is provided
