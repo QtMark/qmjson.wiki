@@ -2,16 +2,16 @@
 
 There are a number of ways that a contributor can ask questions, provide feedback, or simply file a bug report. 
 
-### Bug Tracking
+**Bug Tracking**
 https://github.com/QtMark/qmjson/issues
 
-### Mailing List
+**Mailing List**
 https://groups.google.com/forum/#!forum/qtmark
 
-### IRC
-server: chat.freenode.net (freenode)
-port: 6667
-channel: #qtmark
+**IRC**
+server: chat.freenode.net (freenode) <br>
+port: 6667 <br>
+channel: #qtmark <br>
 
 ## Fork
 
