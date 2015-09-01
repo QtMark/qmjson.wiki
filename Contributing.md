@@ -1,19 +1,19 @@
-## Resources
+## Contributor Resources
 
 There are a number of ways that a contributor can ask questions, provide feedback, or simply file a bug report. 
 
-**Bug Tracking** <br>
+**Bug Tracking:** <br>
 https://github.com/QtMark/qmjson/issues
 
-**Mailing List** <br>
+**Mailing List:** <br>
 https://groups.google.com/forum/#!forum/qtmark
 
-**IRC** <br>
+**IRC:** <br>
 server: chat.freenode.net (freenode) <br>
 port: 6667 <br>
 channel: #qtmark
 
-## Fork
+## Forking
 
 Before you can contribute to a QtMark Library, you must fork the repo that you wish to contribute to. GitHub already has great docs on how to fork a repo, make a modification, and create a pull request. If you are not familiar with this process, please read the following before continuing.
 
