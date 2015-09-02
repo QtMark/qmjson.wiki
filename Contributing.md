@@ -67,45 +67,34 @@ The commit messages are used to generate the change log that is provided with th
 
 - Each git commit should be focused. That is to say, please do not solve more than one problem in a single commit. Pull requests are welcome to contain several commits, but the commits themselves should be focused, so that the commit message has real value. 
 - If a commit is large, or absolutely must solve more than one problem, please provide a bulleted list of all of the changes that occurred. 
+- Sign off all commits using --signoff
 
-When committing to the repo, please follow the following guidelines:
+When committing to the repo, please apply the following guidelines:
 
 - Provide a subject, body and resolves section
 - Separate subject from body with a blank line
 - Limit the subject line to 50 characters
-- Capitalize the subject line
-- Do not end the subject line with a period
-- Use the imperative mood in the subject line
+- Capitalize the subject line and do _not_ end with a period
 - Wrap the body at 72 characters
 - Use the body to explain what and why vs. how
 - The last line of the commit should include the following if it resolves a bug: Resolves: <link>
 
+The following provides an example
+
 ```
-Summarize changes in around 50 characters or less
+Fixed bug with linking to QtGui
 
-More detailed explanatory text, if necessary. Wrap it to about 72
-characters or so. In some contexts, the first line is treated as the
-subject of the commit and the rest of the text as the body. The
-blank line separating the summary from the body is critical (unless
-you omit the body entirely); various tools like `log`, `shortlog`
-and `rebase` can get confused if you run the two together.
+The original implementation of the QtMark JSON library contained
+convenience functions for QRect, QSize, QPoint and QColor. These
+functions however required that the end user linked against 
+QtGui, even if this code was not being used. These APIs were 
+removed from the library, and a second library was created so 
+that this functionality can optionally be used instead. In 
+summary:
 
-Explain the problem that this commit is solving. Focus on why you
-are making this change as opposed to how (the code explains that).
-Are there side effects or other unintuitive consequenses of this
-change? Here's the place to explain them.
+- Convenience functions were removed from qmjson
+- A new library (qmjsongui) was added 
+- Unit tests were updated
 
-Further paragraphs come after blank lines.
-
- - Bullet points are okay, too
-
- - Typically a hyphen or asterisk is used for the bullet, preceded
-   by a single space, with blank lines in between, but conventions
-   vary here
-
-If you use an issue tracker, put references to them at the bottom,
-like this:
-
-Resolves: #123
-See also: #456, #789
+Resolves: https://github.com/QtMark/qmjson/issues/1
 ```
