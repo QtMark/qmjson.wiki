@@ -80,7 +80,7 @@ When committing to the repo, please follow the following guidelines:
 - Use the body to explain what and why vs. how
 - The last line of the commit should include the following if it resolves a bug: Resolves: <link>
 
-`
+```
 Summarize changes in around 50 characters or less
 
 More detailed explanatory text, if necessary. Wrap it to about 72
@@ -108,4 +108,4 @@ like this:
 
 Resolves: #123
 See also: #456, #789
-`
+```
