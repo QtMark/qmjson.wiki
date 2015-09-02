@@ -60,3 +60,52 @@ To format the code using astyle, use the following:
 ./tools/astyle/linux/run.sh
 ./tools/astyle/linux/run.sh clean
 ```
+
+## Commit Message Format
+
+The commit messages are used to generate the change log that is provided with the repo. In order to generate an accurate change log, we request a couple of things:
+
+- Each git commit should be focused. That is to say, please do not solve more than one problem in a single commit. Pull requests are welcome to contain several commits, but the commits themselves should be focused, so that the commit message has real value. 
+- If a commit is large, or absolutely must solve more than one problem, please provide a bulleted list of all of the changes that occurred. 
+
+When committing to the repo, please follow the following guidelines:
+
+- Provide a subject, body and resolves section
+- Separate subject from body with a blank line
+- Limit the subject line to 50 characters
+- Capitalize the subject line
+- Do not end the subject line with a period
+- Use the imperative mood in the subject line
+- Wrap the body at 72 characters
+- Use the body to explain what and why vs. how
+- The last line of the commit should include the following if it resolves a bug: Resolves: <link>
+
+`
+Summarize changes in around 50 characters or less
+
+More detailed explanatory text, if necessary. Wrap it to about 72
+characters or so. In some contexts, the first line is treated as the
+subject of the commit and the rest of the text as the body. The
+blank line separating the summary from the body is critical (unless
+you omit the body entirely); various tools like `log`, `shortlog`
+and `rebase` can get confused if you run the two together.
+
+Explain the problem that this commit is solving. Focus on why you
+are making this change as opposed to how (the code explains that).
+Are there side effects or other unintuitive consequenses of this
+change? Here's the place to explain them.
+
+Further paragraphs come after blank lines.
+
+ - Bullet points are okay, too
+
+ - Typically a hyphen or asterisk is used for the bullet, preceded
+   by a single space, with blank lines in between, but conventions
+   vary here
+
+If you use an issue tracker, put references to them at the bottom,
+like this:
+
+Resolves: #123
+See also: #456, #789
+`
