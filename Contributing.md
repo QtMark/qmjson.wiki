@@ -15,7 +15,7 @@ channel: #qtmark
 
 ## Forking
 
-Before you can contribute to a QtMark Library, you must fork the repo that you wish to contribute to. GitHub already has great docs on how to fork a repo, make a modification, and create a pull request. If you are not familiar with this process, please read the following before continuing.
+Before you can contribute to a QtMark Library, you must fork the repo that you wish to contribute to. GitHub already has great docs on how to fork a repo, make a modification, and create a pull request. If you are not familiar with this process, please read the following before continuing:
 
 https://help.github.com/articles/fork-a-repo <br>
 https://help.github.com/articles/using-pull-requests
@@ -29,55 +29,47 @@ There are two different types of pull requests:
 
 ### New Features
 
-New features are always welcome. Prior to submitting a pull request, you must provide a Request For Comments (RFC) that outlines what features you plan to add and how you plan to implement said features. 
+Prior to submitting a pull request for a new feature, you must provide a Request For Comments (RFC) that outlines what features you plan to add and how you plan to implement said features. Please post this RFC to the QtMark Google Group for comments:
 
 https://groups.google.com/forum/#!forum/qtmark
 
-The RFC will provide the owners with an opportunity to comment on your planned changes prior to it's development to help reduce the number of modifications that will need to be made to accept the pull request. It is perfectly fine develop the modifications to this library prior to getting an RFC approved, but be forewarned that changes might be required. 
+The RFC will provide the maintainers with an opportunity to comment on your planned changes prior to it's development to help reduce the number of modifications that will need to be made to accept the pull request. It is perfectly fine to develop the modifications to this library prior to getting an RFC approved, but be forewarned that changes might be required. 
 
-Once the RFC is approved, and the new feature is implemented, make sure that a link to the RFC in the pull request's commit message. 
+Once the RFC is approved, and the new feature is implemented, make sure that a link to the RFC is in the pull request's commit message. Typically, a commit message would contain a "Resolves:" section. In the case of a new feature, please use "RFC:" instead. The link that is provided should be from Google Groups.  
 
 ### Bug Fixes 
 
-When a bug is discovered, a ticket must be opened for the bug, even if a solution to the issue is already implemented. 
+When a bug is discovered, a ticket must be opened for the bug, even if a solution to the issue is already implemented. Please file the bug under:
 
 https://github.com/QtMark/qmjson/issues
 
-Once an issue is created, please place a link to the issue in the pull request's commit message
+Once an issue is created, please place a link to the issue in the pull request's commit message using "Resolves:".
 
-### Common Requirements
+### Astyle Formatting
 
-Whether a pull request is for a new feature, or a bug, the following will be required before a pull request is merged:
-
-* A unit test must exist that exercises the new feature, or bug that is being addressed in the pull request. If a unit test does not already exist, one must be created. 
-* Any changes to the API must also provide an update to the documentation for the modified APIs. 
-* All code must be formatted using the provided astyle scripts. 
-* Travis CI must report success on all test cases prior to approval
-
-To format the code using astyle, use the following:
+All pull requests must be styled using astyle. Since new versions of astyle generate different formatting, we provide an astyle script that grabs the currently used version of astyle, compiles it, and uses it to format the source code. To use this script, run the following:
 
 ```
 ./tools/astyle/linux/run.sh
 ./tools/astyle/linux/run.sh clean
 ```
 
-## Commit Message Format
+### Commit Message Format
 
-The commit messages are used to generate the change log that is provided with the repo. In order to generate an accurate change log, we request a couple of things:
+We use each commit message to generate the change log that is provided with this repo. In order to generate an accurate change log, we request a couple of things:
 
-- Each git commit should be focused. That is to say, please do not solve more than one problem in a single commit. Pull requests are welcome to contain several commits, but the commits themselves should be focused, so that the commit message has real value. 
+- Each git commit should be focused. That is to say, please do not solve more than one problem in a single commit. Pull requests are welcome to contain several commits, but the commits themselves should be focused, so that each commit message has real value. 
 - If a commit is large, or absolutely must solve more than one problem, please provide a bulleted list of all of the changes that occurred. 
 - Sign off all commits using --signoff
 
 When committing to the repo, please apply the following guidelines:
 
-- Provide a subject, body and resolves section
+- Provide a subject, body and resolves/rfc section
 - Separate subject from body with a blank line
 - Limit the subject line to 50 characters
 - Capitalize the subject line and do _not_ end with a period
 - Wrap the body at 72 characters
 - Use the body to explain what and why vs. how
-- The last line of the commit should include the following if it resolves a bug: Resolves: <link>
 
 The following provides an example
 
