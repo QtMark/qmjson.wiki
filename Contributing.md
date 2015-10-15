@@ -1,6 +1,13 @@
-### Contributor Resources
+### Forking
 
-There are a number of ways that a contributor can ask questions, provide feedback, or simply file a bug report. 
+Before you can contribute to a QtMark Library, you must fork the repo that you wish to contribute to. GitHub already has great docs on how to fork a repo, make a modification, and create a pull request. If you are not familiar with this process, please read the following before continuing:
+
+https://help.github.com/articles/fork-a-repo <br>
+https://help.github.com/articles/using-pull-requests
+
+### Questions
+
+This project provides multiple methods for asking other community members questions about the project. All questions are welcome, but prior to asking a question, please ensure that existing documentation and / or previous Q&As have not already answered your question prior to submission. 
 
 **Bug Tracking:** <br>
 https://github.com/QtMark/qmjson/issues
@@ -13,27 +20,12 @@ server: chat.freenode.net (freenode) <br>
 port: 6667 <br>
 channel: #qtmark
 
-### Forking
-
-Before you can contribute to a QtMark Library, you must fork the repo that you wish to contribute to. GitHub already has great docs on how to fork a repo, make a modification, and create a pull request. If you are not familiar with this process, please read the following before continuing:
-
-https://help.github.com/articles/fork-a-repo <br>
-https://help.github.com/articles/using-pull-requests
-
-### Questions
-
-This project provides multiple methods for asking other community members questions about the project. All questions are welcome, but prior to asking a question, please ensure that existing documentation and / or previous Q&As have not already answered your question prior to submission. 
-
-- link to mailing list
-- link to forum
-- link to issue tracker
-- IRC info
-
 ### Feature Requests
 
 Feature requests are always welcome as they help to drive the creation of future roadmaps by the community. Please submit all feature requests to the mailing list with “Feature Request:” prepended to the message’s title. Doing so provides a means for community members to filter and comment on the feature requests, ask questions, and provide input. 
 
-- link to mailing list
+**Mailing List:** <br>
+https://groups.google.com/forum/#!forum/qtmark
 
 If a feature request already exists, please use the existing feature request message, and add a “+1” comment to show your desire for the feature. Features requests with higher community support are more likely to be added to the roadmap. 
 
@@ -43,7 +35,8 @@ Please do _not_ add feature requests to the issue tracker. If you plan to implem
 
 All issues should be submitted to the following issue tracker:
 
-- link to issue tracker
+**Bug Tracking:** <br>
+https://github.com/QtMark/qmjson/issues
 
 When submitting an issue, please include the following documentation:
 
