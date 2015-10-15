@@ -144,7 +144,7 @@ For “cpp” code, use the following:
 
 All filenames for this project should be written in snake case. Code is written using Camel Case. Macros should be written in screaming snake case. Please see the following for an example:
 
-[Snake Case](https://en.wikipedia.org/wiki/Snake_case)
+[Snake Case](https://en.wikipedia.org/wiki/Snake_case) <br>
 [Camel Case](https://en.wikipedia.org/wiki/CamelCase)
 
 ### API Documentation
