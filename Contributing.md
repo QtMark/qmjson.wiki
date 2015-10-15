@@ -54,7 +54,8 @@ Prior to submitting changes to the project, a Request for Comments (RFC) is high
 
 All RFCs should be submitted to the project’s mailing list with “RFC:” prepended to the message’s title. Doing so provides a means for community members to filter and comment on the RFC, ask questions, and provide input.  
 
-- link to mailing list
+**Mailing List:** <br>
+https://groups.google.com/forum/#!forum/qtmark
 
 Although an RFC can take on any format, please ensure that an RFC includes the following:
 
