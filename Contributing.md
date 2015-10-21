@@ -1,6 +1,6 @@
 ### Forking
 
-Before you can contribute to a QtMark Library, you must fork the repo that you wish to contribute to. GitHub already has great docs on how to fork a repo, make a modification, and create a pull request. If you are not familiar with this process, please read the following before continuing:
+Before you can contribute, you must fork the repo that you wish to contribute to. GitHub already has great docs on how to fork a repo, make a modification, and create a pull request. If you are not familiar with this process, please read the following before continuing:
 
 https://help.github.com/articles/fork-a-repo <br>
 https://help.github.com/articles/using-pull-requests
@@ -116,9 +116,9 @@ Prior to submitting changes to the project, all source code should be run throug
 
 #### Comments
 
-Comments are almost never kept up-to-date and some developers simply refuse to write them. Instead of forcing developers to comment, this project asks that comments are removed prior to submission, except comments that explain source code that was created via trial and error, or from a document / specification. If trial and error was used to create the source code, please explain each trial, and why the resulting source code was kept. For source code that adheres to a specification or document, please reference the document, it’s version number, and the location in the document that the source code implements. 
+With the exception of API documentation, in-body comments are almost never kept up-to-date and some developers simply refuse to write them. Instead of forcing developers to comment, this project asks that in-body comments are removed prior to submission, except comments that explain source code that was created via trial and error, or from a document / specification. If trial and error was used to create the source code, please explain each trial, and why the resulting source code was kept. For source code that adheres to a specification or document, please reference the document, it’s version number, and the location in the document that the source code implements. 
 
-Since comments should be kept to a minimum, source code should be self documenting. For this reason, code that is difficult to follow, cryptic, or otherwise overly complicated will not be accepted by the community. 
+Since in-body comments should be kept to a minimum, source code should be self documenting. For this reason, code that is difficult to follow, cryptic, or otherwise overly complicated will not be accepted by the community. 
 
 For “c” code, use the following:
 
